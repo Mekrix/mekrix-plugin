@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mekrix": {
+      "type": "http",
+      "url": "https://mekrix.com/mcp"
+    }
+  }
+}

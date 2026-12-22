@@ -1,0 +1,14 @@
+{
+  "name": "mekrix",
+  "description": "Mekrix: turn designs into delivered physical products.",
+  "owner": {
+    "name": "Mekrix"
+  },
+  "plugins": [
+    {
+      "name": "mekrix",
+      "source": "./",
+      "description": "Get things made: 3D prints, CNC and sheet metal, PCBs, books, prints, merch and packaging, quoted, ordered and tracked from Claude."
+    }
+  ]
+}
