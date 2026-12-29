@@ -24,7 +24,7 @@ What to send for each kind of thing, and its limits: `https://mekrix.com/make.md
 4. **get_quote** with all items in one manifest (mixed domains are fine: one order,
    one payment). Each part ships from its own supplier, and things from the same supplier are ordered together
    (`ordered_with`), so put all ten photos in one order: ten orders would pay for ten deliveries. Things for several people: one item each, with their address in `deliver_to` (up to 25), and read every address back. The human wants one parcel? Set `optimize` to `fewest_parcels`: one supplier then makes as much of it as it can (a board and its case, for example). Packing parts from several suppliers into one box takes a `kitting` line. It works in the sandbox, and on live orders only when the quote's warnings offer it.
-5. **create_draft_build** (free). Show the human: total, lead time, suppliers and any guardrails.
+5. **create_draft_build** (free). Show the human: total, lead time, where each part is sent from and any guardrails.
    "Order that again", or 50 more after a good sample? Send `repeat` with the earlier build's id, and `quantity` if it changes.
 6. Only after the human says yes: **commit_build** with `confirm: true`, the `confirm_token`, and a UUID
    `idempotency_key` you reuse on retries. Wallet short? **pay_for_build** returns a card checkout link
