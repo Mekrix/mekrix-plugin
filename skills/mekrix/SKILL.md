@@ -54,8 +54,8 @@ Read `https://mekrix.com/make/your-own-shop.md` first. Use the REST API with an 
 and the shop's own order number as `reference` and in the idempotency key. Write and test it with a sandbox key.
 
 ## Recipes
-Ready-made manifests: **list_templates** (or `GET /api/v1/templates`). Python client: `curl -O <server>/sdk/mekrix.py`;
-TypeScript: `<server>/sdk/mekrix.ts`. Check a manifest without a key: `POST /api/v1/manifest/check`.
+Ready-made manifests: **list_templates** (or `GET /api/v1/templates`). Python client: `pip install mekrix`, or `curl -O <server>/sdk/mekrix.py`;
+TypeScript: `npm install mekrix`, or `<server>/sdk/mekrix.ts`. Check a manifest without a key: `POST /api/v1/manifest/check`.
 Calling the REST API from Python's `urllib`? Set a User-Agent: Cloudflare rejects the default `Python-urllib` one.
 
 ## Examples
